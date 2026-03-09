@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Usaha Buku Ferdyano</title>
+<link rel ="stylesheet" href ="style.css"/>
+<nav class="navbar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Produk.html">Produk</a></li>
+      <li><a href="Bedah Buku Artikel.html">Bedah Buku Artikel</a></li>
+        <li><a href="Testimoni.html">Testimoni</a></li>
+      <li><a href="Tampil Testimoni.html">Tampil Testimoni</a></li>  
+      <li><a href="Video Produk Event.html">Video Produk Event</a></li>
+      <li><a href="Kontak.html">Kontak</a></li>
+ </ul>
+</nav>
+</head>
+<body>
+    <section class="daftar-produk">
+    <div class="produk">
+    <img src="Image/Legends of Barcelona in action.png">  
+    <div class="container">
+  <div class="stat-card">
+    <span class="counter" data-target="512847">0</span>
+    <span class="label">Pengunjung Puas</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="897529">0</span>
+    <span class="label">Data Pengunjung</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="445791">0</span>
+    <span class="label">Buku Favorit</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="384698">0</span>
+    <span class="label">Pengunjung Terbaik</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="297436">0</span>
+    <span class="label">Rating Positif</span>
+  </div>
+</div>
+<script>
+  const counters = document.querySelectorAll('.counter');
+  
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      
+      // Mengatur durasi animasi agar halus
+      const speed = 150; 
+      const increment = target / speed;
+
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCount, 15);
+      } else {
+        counter.innerText = target;
+      }
+    };
+
+    updateCount();
+  });
+</script>
+  
+    
+    
+    <h1>Selamat Datang di Usaha Buku Fajar</h1>
+    <h2>Aneka Buku Berkualitas untuk Pecinta Literasi</h2>
+
+    <p>
+        Website ini berisi informasi tentang produk buku, bedah buku, dan testimoni pelanggan.
+    </p>
+
+    <p>
+        Website buku sebaiknya memiliki desain yang bersih, rapi, dan menenangkan.
+        Penggunaan tipografi yang mudah dibaca (serif atau sans-serif modern)
+        sangat krusial karena audiens adalah orang-orang yang gemar membaca.
+    </p>
+
+    <p>
+        Warna yang digunakan sebaiknya hangat seperti krem, kayu, atau biru tua
+        untuk memberikan kesan intelektual dan nyaman.
+    </p>
+
+    <p>
+        Navigasi: Menu harus dikategorikan berdasarkan Genre, Penulis, Buku Terlaris (Bestseller), dan Rilisan Terbaru.
+    </p>
+
+    <h2>Mengenal Ukuran Buku by Fajar</h2>
+    <p>
+        Ukuran Buku adalah sebuah inisiatif yang berfokus pada kurasi literatur
+        dan apresiasi terhadap objek buku. Di bawah arahan Fajar, platform ini
+        menjadi wadah bagi pecinta buku yang mencari judul-judul berkualitas.
+    </p>
+
+    
+
+
+    
+    <h2>Tips Merawat Buku by Fajar</h2>
+    <p>📖 3 Aturan Merawat Buku
+- Simpan di tempat kering – hindari lembap agar tidak berjamur.
+- Gunakan pembatas buku – jangan melipat sudut halaman.
+- Pegang dengan tangan bersih – cegah noda dan kotoran menempel.
+</p>
+
+    <h2>Informasi Mencari Buku Terbaik</h2>
+    <p>
+        Jika Anda menyukai satu buku, kemungkinan besar Anda akan menyukai karya lain
+        dari penulis yang sama atau penerbit yang memiliki selera serupa.
+        Lihat juga rekomendasi dari penulis lain di sampul belakang buku.
+    </p>
+
+    <h2>Lokasi Toko Kami</h2>
+    <p>
+        Tersembunyi di balik riuhnya Jalan Braga, Sudut Baca Kolektif adalah hidden gem
+        bagi mereka yang mencari buku langka. Suasana toko sangat tenang dan sejuk.
+    </p>
+
+    <h2>Kontak Admin Toko</h2>
+    <p>
+        WhatsApp: <strong>0896-5114-9200</strong>
+    </p>
+
+</body>
+</html>
